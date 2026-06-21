@@ -1,0 +1,7 @@
+# requirements.txt 完整内容，没有的话新建文本文档粘贴
+streamlit
+pandas
+plotly
+folium
+streamlit-folium
+matplotlib
